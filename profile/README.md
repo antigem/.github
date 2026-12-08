@@ -26,7 +26,7 @@ Antigravity, Claude Code, Codex and OpenCode in one free, open source app.
 - 🐧 **A real Linux terminal.** Built on Termux packages, with `pkg`, Git, Python, Node and the rest; an Ubuntu chroot on rooted phones.
 - 📝 **Editor, Git and a browser.** Edit code, commit and push, and preview your site in a browser the agents can control.
 - 🧩 **Made to grow.** MCP servers, plugins, mini apps, translations and pets, all installed from inside the app.
-- 💻 **Phone and PC together.** AntiGem for VS Code runs the same agents on your computer, and the app can use them over **Connect to PC**.
+- 💻 **Phone and PC together.** [AntiGem for PC](https://github.com/antigem/antigem_for_pc) runs the same agents on your computer, as a VS Code extension or in your browser without VS Code, and the app can use them over **Connect to PC**.
 
 Android 7.0 or newer · free and open source under GPLv3.
 
@@ -37,8 +37,8 @@ Android 7.0 or newer · free and open source under GPLv3.
 | Project | What it is |
 | --- | --- |
 | **[AntiGem](https://github.com/antigem/antigem)** · Android | The app: the four agents, a Linux terminal, a code editor, Git and a browser the agents can control. |
-| **[AntiGem for VS Code](https://github.com/antigem/antigem_vscode_extension)** | The same agents and chat in a VS Code sidebar. **Connect phone** lets the app on your phone use them. |
-| **[AntiGem Browser Bridge](https://github.com/antigem/antigem-browser-extension)** · Chrome | Lets agents in AntiGem for VS Code use your real Chrome: open and read pages, click, type, fill forms, take screenshots. |
+| **[AntiGem for PC](https://github.com/antigem/antigem_for_pc)** · VS Code, browser | The same agents and chat on your computer: a VS Code extension, or lightweight in your browser without VS Code. **Connect phone** lets the app on your phone use them. |
+| **[AntiGem Browser Bridge](https://github.com/antigem/antigem-browser-extension)** · Chrome | Lets agents in AntiGem for PC use your real Chrome: open and read pages, click, type, fill forms, take screenshots. |
 
 ### 🧩 Made by the community, installed from the app
 
