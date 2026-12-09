@@ -7,7 +7,7 @@
 *A gem that defies gravity. A full coding environment, light enough to carry in your pocket.*
 
 **AI coding agents, a real Linux terminal, a code editor and a browser on your Android phone.**<br>
-Antigravity, Claude Code, Codex and OpenCode in one free, open source app.
+Antigravity, Claude Code, Codex, Deepseek and OpenCode in one free, open source app.
 
 [![Download](https://img.shields.io/github/v/release/antigem/antigem?style=flat-square&label=Download&color=7c3aed)](https://github.com/antigem/antigem/releases/latest)
 [![Stars](https://img.shields.io/github/stars/antigem/antigem?style=flat-square&color=f59e0b)](https://github.com/antigem/antigem/stargazers)
@@ -22,7 +22,7 @@ Antigravity, Claude Code, Codex and OpenCode in one free, open source app.
 
 ## What is AntiGem?
 
-- 🤖 **Four coding agents, one chat.** Antigravity, Claude Code, Codex and OpenCode run on the phone itself, with one chat screen, one chat list and one settings page.
+- 🤖 **Five coding agents, one chat.** Antigravity, Claude Code, Codex, Deepseek and OpenCode run on the phone itself, with one chat screen, one chat list and one settings page.
 - 🐧 **A real Linux terminal.** Built on Termux packages, with `pkg`, Git, Python, Node and the rest; an Ubuntu chroot on rooted phones.
 - 📝 **Editor, Git and a browser.** Edit code, commit and push, and preview your site in a browser the agents can control.
 - 🧩 **Made to grow.** MCP servers, plugins, mini apps, translations and pets, all installed from inside the app.
